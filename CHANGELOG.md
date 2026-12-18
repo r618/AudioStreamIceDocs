@@ -97,4 +97,4 @@ this is currently problematic for the Ogg/OPUS codec and is worked around in the
 ## 1.5.0
 - Unity 6000.3 LTS as submission and base version
 - optimization and fixes for decoders, long running streams, tags content and audio quality
-- updated and enhanced demo scene
+- added more public radio links to and updated and enhanced demo scene
