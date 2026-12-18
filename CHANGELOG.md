@@ -93,3 +93,8 @@ this is currently problematic for the Ogg/OPUS codec and is worked around in the
 - track changes/chaining for Ogg/OPUS streams
 - Ogg/OPUS decoder uses clean-room implementation subset of Ogg spec (RFC 3533) for this streaming asset only
 - removed Concentus.oggfile library from the asset
+
+## 1.5.0
+- Unity 6000.3 LTS as submission and base version
+- optimization and fixes for decoders, long running streams, tags content and audio quality
+- updated and enhanced demo scene
